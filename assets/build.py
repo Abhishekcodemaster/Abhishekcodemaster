@@ -130,6 +130,6 @@ def stack(mode, t):
 
 for mode, theme in THEMES.items():
     hero(mode, theme)
-    project(mode, theme, "Sakuhin", ["Android app that", "updates itself"], 3)
-    project(mode, theme, "Marquee", ["Android app with", "signed releases"], 11)
+    project(mode, theme, "Sakuhin", ["Discover anime and", "track your watchlist"], 3)
+    project(mode, theme, "Marquee", ["Find movies and shows", "and where to watch"], 11)
     stack(mode, theme)

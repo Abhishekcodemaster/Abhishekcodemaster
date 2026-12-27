@@ -5,8 +5,8 @@
 ## Apps I've shipped
 
 <p align="center">
-  <a href="https://github.com/Abhishekcodemaster/sakuhin-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sakuhin-dark.svg"><img src="assets/sakuhin-light.svg" width="49%" alt="Sakuhin: an Android app that updates itself. Get the APK."></picture></a>
-  <a href="https://github.com/Abhishekcodemaster/marquee-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg"><img src="assets/marquee-light.svg" width="49%" alt="Marquee: an Android app with signed releases. Get the APK."></picture></a>
+  <a href="https://github.com/Abhishekcodemaster/sakuhin-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sakuhin-dark.svg"><img src="assets/sakuhin-light.svg" width="49%" alt="Sakuhin: discover anime and track your watchlist. Get the APK."></picture></a>
+  <a href="https://github.com/Abhishekcodemaster/marquee-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg"><img src="assets/marquee-light.svg" width="49%" alt="Marquee: find movies and shows and where to watch. Get the APK."></picture></a>
 </p>
 
 ## About me
