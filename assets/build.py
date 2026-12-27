@@ -26,6 +26,7 @@ GLYPHS = {
     "A": "01110 10001 10001 11111 10001 10001 10001",
     "B": "11110 10001 10001 11110 10001 10001 11110",
     "E": "11111 10000 10000 11110 10000 10000 11111",
+    "F": "11111 10000 10000 11110 10000 10000 10000",
     "H": "10001 10001 10001 11111 10001 10001 10001",
     "I": "111 010 010 010 010 010 111",
     "K": "10001 10010 10100 11000 10100 10010 10001",
@@ -95,9 +96,9 @@ def svg(name, w, h, title, body):
 
 
 def hero(mode, t):
-    line = "I build Android apps, and I'm learning C++."
+    line = "I build Android apps and a game called Fallen Bell."
     body = WAVE + grid("ABHISHEK", 56, 13, 15, t)
-    body += text(line, (840 - width(line, 27)) / 2, 243, 27, t["ink"], "Bold")
+    body += text(line, (840 - width(line, 26)) / 2, 243, 26, t["ink"], "Bold")
     svg(f"hero-{mode}.svg", 840, 262, "Abhishek. " + line, body)
 
 
@@ -109,6 +110,15 @@ def project(mode, t, name, note, seed):
         body += text(part, 172, 106 + i * 24, 17, t["muted"])
     body += text("Get the APK →", 172, 170, 18, t["accent"], "Bold")
     svg(f"{name.lower()}-{mode}.svg", 410, 200, f"{name}: {' '.join(note)}", body)
+
+
+def game(mode, t):
+    body = WAVE + f'<rect x="1" y="1" width="838" height="198" rx="12" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>'
+    body += grid("FB", 19, 11, 14, t, ox=22, oy=23, seed=5)
+    body += text("Fallen Bell", 326, 90, 46, t["ink"], "Bold")
+    body += text("A game I'm creating", 326, 126, 21, t["muted"])
+    body += text("Still in development", 326, 160, 21, t["accent"], "Bold")
+    svg(f"fallen-bell-{mode}.svg", 840, 200, "Fallen Bell: a game I'm creating, still in development", body)
 
 
 def stack(mode, t):
@@ -132,4 +142,5 @@ for mode, theme in THEMES.items():
     hero(mode, theme)
     project(mode, theme, "Sakuhin", ["Discover anime and", "track your watchlist"], 3)
     project(mode, theme, "Marquee", ["Find movies and shows", "and where to watch"], 11)
+    game(mode, theme)
     stack(mode, theme)
